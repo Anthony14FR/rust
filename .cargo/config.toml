@@ -1,2 +1,6 @@
+# Settings for this machine only, such as a `[patch.crates-io]` that builds the app against a local checkout of
+# Laravel. Git ignores the file.
+include = [{ path = "config.local.toml", optional = true }]
+
 [build]
 build-dir = "{cargo-cache-home}/build/laravel-rust"
